@@ -45,7 +45,7 @@
 
   <script>try{var p=new URLSearchParams(window.location.search);if(!p.has('intro')&&!p.has('replay')&&(sessionStorage.getItem('vp_intro_seen')==='1'||(window.location.hash&&window.location.hash!=='#intro'))){document.documentElement.classList.remove('intro-active');}}catch(e){}</script>
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="assets/css/style.css?v=20261215_ny2">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261215_ny3">
   <link rel="canonical" href="https://volodiumparfum.ru/">
 </head>
 <body class="intro-active">
@@ -66,7 +66,11 @@
   <!-- Top Promo Announcement Bar -->
   <div class="promo-announcement-bar" id="promoTopBar">
     <div class="container promo-bar-content">
-      <span class="promo-bar-text">✨ Промокод <span class="promo-badge-pill" onclick="copyPromoCode('СТАРТ')" title="Нажмите, чтобы применить">СТАРТ</span> — скидка 10% на ваш первый заказ</span>
+      <span class="promo-bar-text">
+        <svg class="promo-flake-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"/></svg>
+        Промокод <span class="promo-badge-pill" onclick="copyPromoCode('СТАРТ')" title="Нажмите, чтобы применить">СТАРТ</span> — скидка 10% на ваш первый заказ
+        <svg class="promo-flake-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"/></svg>
+      </span>
     </div>
   </div>
 
@@ -75,16 +79,29 @@
     <div class="container header-inner">
       <a href="index.html" class="brand" aria-label="VOLODIUM PARFUM">
         <div class="brand-text-stacked">
-          <svg class="brand-santa-hat" viewBox="0 0 36 28" fill="none" aria-hidden="true">
-            <path d="M6 21C7.5 11.5 14.5 4.5 24.5 4.5C28.5 4.5 31.5 6.8 32.2 10.2C27.5 8.8 23.5 10.2 21.8 13.8C20.6 16.3 20.5 19.2 20.5 21H6Z" fill="url(#vpHatGrad)"/>
-            <circle cx="32" cy="10.8" r="3.4" fill="#FFFFFF" stroke="#E8DFD5" stroke-width="0.6"/>
-            <rect x="3.5" y="19" width="19.5" height="5.5" rx="2.75" fill="#FFFFFF" stroke="#E8DFD5" stroke-width="0.6"/>
+          <svg class="brand-santa-hat" viewBox="0 0 44 34" fill="none" aria-hidden="true">
             <defs>
-              <linearGradient id="vpHatGrad" x1="6" y1="5" x2="29" y2="21" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stop-color="#8B182B"/>
-                <stop offset="100%" stop-color="#580C18"/>
+              <linearGradient id="vpHatBody" x1="6" y1="4" x2="34" y2="25" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#A81D32"/>
+                <stop offset="55%" stop-color="#7B1222"/>
+                <stop offset="100%" stop-color="#4D0A14"/>
               </linearGradient>
+              <linearGradient id="vpFurCuff" x1="4" y1="22" x2="29" y2="30" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFFFFF"/>
+                <stop offset="100%" stop-color="#EDE6DF"/>
+              </linearGradient>
+              <radialGradient id="vpPom" cx="35%" cy="35%" r="65%">
+                <stop offset="0%" stop-color="#FFFFFF"/>
+                <stop offset="100%" stop-color="#DFD7CE"/>
+              </radialGradient>
             </defs>
+            <path d="M7 24C8.5 12.5 17 4.5 28.5 4.8C33.5 5 37.5 8 38.2 12.2C32.5 10.2 27.2 12 25.2 16.5C23.8 19.6 24 22.5 24 24H7Z" fill="url(#vpHatBody)"/>
+            <path d="M12.5 15.5C15.5 10.5 21 7.2 27.8 7.5" stroke="#D14A5E" stroke-width="1.2" stroke-linecap="round" opacity="0.55"/>
+            <circle cx="38.2" cy="13.2" r="4.2" fill="url(#vpPom)" stroke="#E3DAD0" stroke-width="0.6"/>
+            <path d="M4.5 25.5C4.5 23.3 6.2 21.8 8.4 21.8H24.6C26.8 21.8 28.5 23.3 28.5 25.5C28.5 27.7 26.8 29.2 24.6 29.2H8.4C6.2 29.2 4.5 27.7 4.5 25.5Z" fill="url(#vpFurCuff)" stroke="#E2D9D0" stroke-width="0.6"/>
+            <circle cx="9" cy="24.5" r="1.4" fill="#FFFFFF" opacity="0.9"/>
+            <circle cx="16.5" cy="24" r="1.6" fill="#FFFFFF" opacity="0.9"/>
+            <circle cx="24" cy="24.6" r="1.3" fill="#FFFFFF" opacity="0.9"/>
           </svg>
           <span class="brand-title">VOLODIUM</span>
           <span class="brand-sub">PARFUM</span>
@@ -253,10 +270,13 @@
             <path d="M168 15L154 6M162 18L148 28M152 24L136 14M145 27L132 40M134 34L118 24M128 38L116 52M116 44L102 36M110 49L100 64" stroke="#365A3C" stroke-width="2.2" stroke-linecap="round"/>
             <path d="M174 28C154 42 134 58 114 80" stroke="#26402B" stroke-width="2.6" stroke-linecap="round"/>
             <path d="M162 36L149 28M158 40L148 54M146 49L132 42M140 54L132 68M128 65L115 58" stroke="#426B49" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="138" cy="31" r="4" fill="#9E1B2B"/>
+            <circle cx="145" cy="35" r="3.6" fill="#B82537"/>
+            <circle cx="134" cy="38" r="3.2" fill="#8A1423"/>
             <circle cx="152" cy="18" r="4.5" fill="#F8D87C" opacity="0.9"/>
             <circle cx="152" cy="18" r="9" fill="#F8D87C" opacity="0.22"/>
-            <circle cx="126" cy="40" r="3.8" fill="#FFE69D" opacity="0.9"/>
-            <circle cx="126" cy="40" r="8" fill="#FFE69D" opacity="0.22"/>
+            <circle cx="122" cy="44" r="3.8" fill="#FFE69D" opacity="0.9"/>
+            <circle cx="122" cy="44" r="8" fill="#FFE69D" opacity="0.22"/>
             <circle cx="142" cy="58" r="4" fill="#F8D87C" opacity="0.85"/>
             <circle cx="142" cy="58" r="8" fill="#F8D87C" opacity="0.2"/>
             <circle cx="104" cy="52" r="2.8" fill="#FFFFFF" opacity="0.85"/>
@@ -278,6 +298,23 @@
           <a href="catalog.html" class="btn-hero-burgundy">
             <span>Каталог ароматов</span>
             <span aria-hidden="true">→</span>
+            <span class="btn-ny-snowflakes" aria-hidden="true">
+              <svg viewBox="0 0 90 48" fill="none">
+                <g stroke="#FFFFFF" stroke-linecap="round">
+                  <g transform="translate(56,16)" stroke-width="1.4" opacity="0.65">
+                    <path d="M0-9v18M-9 0h18M-6.4-6.4l12.8 12.8M6.4-6.4L-6.4 6.4"/>
+                  </g>
+                  <g transform="translate(28,32)" stroke-width="1.2" opacity="0.45">
+                    <path d="M0-6v12M-6 0h12M-4.2-4.2l8.4 8.4M4.2-4.2L-4.2 4.2"/>
+                  </g>
+                  <g transform="translate(76,34)" stroke-width="1.2" opacity="0.4">
+                    <path d="M0-5v10M-5 0h10M-3.5-3.5l7 7M3.5-3.5l-7 7"/>
+                  </g>
+                </g>
+                <circle cx="42" cy="14" r="1.4" fill="#FFFFFF" opacity="0.5"/>
+                <circle cx="72" cy="10" r="1.1" fill="#FFFFFF" opacity="0.45"/>
+              </svg>
+            </span>
           </a>
           <a href="quiz.html" class="btn-hero-outline">
             <span>Подобрать аромат</span>

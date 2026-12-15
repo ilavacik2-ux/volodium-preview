@@ -17563,7 +17563,20 @@ body.hero-cinematic-active .header .trigger-cart svg {
   }
 }
 
-/* Santa Hat on VOLODIUM Logo (Desktop & Mobile, zero layout shift) */
+/* Santa Hat on VOLODIUM Logo (Right corner on 'M', zero layout shift) */
+.promo-bar-text {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.promo-flake-icon {
+  opacity: 0.85;
+  flex-shrink: 0;
+}
+
 .header .brand-text-stacked {
   position: relative !important;
 }
@@ -17571,13 +17584,37 @@ body.hero-cinematic-active .header .trigger-cart svg {
 .brand-santa-hat {
   position: absolute;
   top: -11px;
-  left: -8px;
-  width: 22px;
-  height: 17px;
-  transform: rotate(-14deg);
+  right: -13px;
+  width: 28px;
+  height: 22px;
+  transform: rotate(12deg);
   pointer-events: none;
   z-index: 5;
-  filter: drop-shadow(0 1px 2px rgba(45, 20, 24, 0.18));
+  filter: drop-shadow(0 1px 2px rgba(45, 20, 24, 0.22));
+}
+
+.btn-hero-burgundy {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-hero-burgundy > span:not(.btn-ny-snowflakes) {
+  position: relative;
+  z-index: 2;
+}
+
+.btn-ny-snowflakes {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 96px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.btn-ny-snowflakes svg {
+  width: 100%;
+  height: 100%;
+  display: block;
 }
 
 @media (max-width: 1023px) {
