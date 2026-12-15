@@ -17557,11 +17557,64 @@ body.hero-cinematic-active .header .trigger-cart svg {
     background-size: cover;
     padding: clamp(3rem, 5.5vh, 4.5rem) 0;
   }
+
+  .hero-mobile-ny-decor {
+    display: none;
+  }
+}
+
+/* Santa Hat on VOLODIUM Logo (Desktop & Mobile, zero layout shift) */
+.header .brand-text-stacked {
+  position: relative !important;
+}
+
+.brand-santa-hat {
+  position: absolute;
+  top: -11px;
+  left: -8px;
+  width: 22px;
+  height: 17px;
+  transform: rotate(-14deg);
+  pointer-events: none;
+  z-index: 5;
+  filter: drop-shadow(0 1px 2px rgba(45, 20, 24, 0.18));
 }
 
 @media (max-width: 1023px) {
   .hero-brand-section,
   .hero-brand-section.show-gift {
-    background: radial-gradient(circle at 75% 25%, rgba(197, 160, 89, 0.12) 0%, rgba(250, 247, 242, 0) 60%), #FAF7F2;
+    background:
+      radial-gradient(circle at 86% 18%, rgba(212, 175, 55, 0.16) 0%, rgba(250, 247, 242, 0) 48%),
+      radial-gradient(circle at 12% 88%, rgba(126, 34, 38, 0.06) 0%, rgba(250, 247, 242, 0) 45%),
+      #FAF7F2;
+  }
+
+  .hero-mobile-ny-decor {
+    display: block;
+    position: absolute;
+    top: -10px;
+    right: -16px;
+    width: clamp(104px, 28vw, 136px);
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.92;
+  }
+
+  .hero-mobile-ny-decor svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .hero-brand-title,
+  .hero-brand-sub,
+  .hero-brand-actions {
+    position: relative;
+    z-index: 2;
+  }
+
+  .vp-hero-flake {
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.98) 0%, rgba(226, 188, 108, 0.8) 100%);
+    box-shadow: 0 0 8px rgba(212, 175, 55, 0.55);
   }
 }
